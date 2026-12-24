@@ -1,8 +1,8 @@
 class Lazyxcode < Formula
   desc "Terminal interface for building, running, and testing Xcode projects"
   homepage "https://github.com/rigbyworks/lazyxcode"
-  url "https://github.com/rigbyworks/lazyxcode/archive/refs/tags/v0.4.1.tar.gz"
-  sha256 "5477b6df9a30a4dfba39990477c66a16483c1d35ee668eaf162e4a2867fbce8a"
+  url "https://github.com/rigbyworks/lazyxcode/archive/refs/tags/v0.4.2.tar.gz"
+  sha256 "e5fa4c8b34d0ebaded2eaae3296dca8eeb578e46573718cf11ad4fb3b23cc48c"
   license "MIT"
 
   depends_on xcode: ["27.0", :build]
